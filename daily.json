@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 16:42 KST",
+ "generated_at": "2026-11-30 17:41 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
@@ -9,19 +9,36 @@
    "keyword": "산불",
    "spike": {
     "start": "2026-11-28",
-    "end": "2026-11-28",
-    "peak_date": "2026-11-28",
-    "peak_value": 53.8,
+    "end": "2026-11-29",
+    "peak_date": "2026-11-29",
+    "peak_value": 93.1,
     "baseline": 8.3,
     "baseline_kind": "rolling",
     "news_period": [
      "2026-11-26",
-     "2026-11-30"
+     "2026-12-01"
     ],
     "error": "AuthenticationError"
    },
    "explanation": null,
    "explain_state": "error"
+  },
+  {
+   "keyword": "손흥민",
+   "spike": {
+    "start": "2026-11-29",
+    "end": "2026-11-29",
+    "peak_date": "2026-11-29",
+    "peak_value": 57.1,
+    "baseline": 17.1,
+    "baseline_kind": "rolling",
+    "news_period": [
+     "2026-11-27",
+     "2026-12-01"
+    ]
+   },
+   "explanation": null,
+   "explain_state": "budget_exhausted"
   },
   {
    "keyword": "폭설",
@@ -45,14 +62,14 @@
    "keyword": "블랙핑크",
    "spike": {
     "start": "2026-11-28",
-    "end": "2026-11-28",
+    "end": "2026-11-29",
     "peak_date": "2026-11-28",
     "peak_value": 100.0,
     "baseline": 19.3,
     "baseline_kind": "rolling",
     "news_period": [
      "2026-11-26",
-     "2026-11-30"
+     "2026-12-01"
     ]
    },
    "explanation": null,
@@ -93,23 +110,6 @@
    },
    "explanation": null,
    "explain_state": "error"
-  },
-  {
-   "keyword": "관세",
-   "spike": {
-    "start": "2026-11-24",
-    "end": "2026-11-26",
-    "peak_date": "2026-11-25",
-    "peak_value": 100.0,
-    "baseline": 8.0,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-11-22",
-     "2026-11-28"
-    ]
-   },
-   "explanation": null,
-   "explain_state": "budget_exhausted"
   },
   {
    "keyword": "파업",
