@@ -1,22 +1,57 @@
 {
- "generated_at": "2026-11-30 17:41 KST",
+ "generated_at": "2026-12-02 01:16 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
  "spent_usd": 0.04,
  "items": [
   {
+   "keyword": "싱크홀",
+   "spike": {
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "peak_date": "2026-11-30",
+    "peak_value": 45.7,
+    "baseline": 12.1,
+    "baseline_kind": "rolling",
+    "news_period": [
+     "2026-11-28",
+     "2026-12-02"
+    ],
+    "error": "AuthenticationError"
+   },
+   "explanation": null,
+   "explain_state": "error"
+  },
+  {
+   "keyword": "파업",
+   "spike": {
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "peak_date": "2026-11-30",
+    "peak_value": 21.3,
+    "baseline": 4.2,
+    "baseline_kind": "rolling",
+    "news_period": [
+     "2026-11-28",
+     "2026-12-02"
+    ]
+   },
+   "explanation": null,
+   "explain_state": "budget_exhausted"
+  },
+  {
    "keyword": "산불",
    "spike": {
     "start": "2026-11-28",
-    "end": "2026-11-29",
+    "end": "2026-11-30",
     "peak_date": "2026-11-29",
     "peak_value": 93.1,
     "baseline": 8.3,
     "baseline_kind": "rolling",
     "news_period": [
      "2026-11-26",
-     "2026-12-01"
+     "2026-12-02"
     ],
     "error": "AuthenticationError"
    },
@@ -92,41 +127,6 @@
    },
    "explanation": null,
    "explain_state": "error"
-  },
-  {
-   "keyword": "싱크홀",
-   "spike": {
-    "start": "2026-11-26",
-    "end": "2026-11-27",
-    "peak_date": "2026-11-26",
-    "peak_value": 100.0,
-    "baseline": 11.4,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-11-24",
-     "2026-11-29"
-    ],
-    "error": "AuthenticationError"
-   },
-   "explanation": null,
-   "explain_state": "error"
-  },
-  {
-   "keyword": "파업",
-   "spike": {
-    "start": "2026-11-24",
-    "end": "2026-11-27",
-    "peak_date": "2026-11-24",
-    "peak_value": 100.0,
-    "baseline": 3.5,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-11-22",
-     "2026-11-29"
-    ]
-   },
-   "explanation": null,
-   "explain_state": "budget_exhausted"
   }
  ]
 }
