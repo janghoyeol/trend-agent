@@ -1,10 +1,28 @@
 {
- "generated_at": "2026-12-03 06:43 KST",
+ "generated_at": "2026-12-04 10:14 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
- "spent_usd": 0.04,
+ "spent_usd": 0.03,
  "items": [
+  {
+   "keyword": "비트코인",
+   "spike": {
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "peak_date": "2026-12-03",
+    "peak_value": 100.0,
+    "baseline": 23.8,
+    "baseline_kind": "rolling",
+    "news_period": [
+     "2026-12-01",
+     "2026-12-05"
+    ],
+    "error": "AuthenticationError"
+   },
+   "explanation": null,
+   "explain_state": "error"
+  },
   {
    "keyword": "산불",
    "spike": {
@@ -27,84 +45,14 @@
    "keyword": "미세먼지",
    "spike": {
     "start": "2026-12-01",
-    "end": "2026-12-01",
+    "end": "2026-12-02",
     "peak_date": "2026-12-01",
     "peak_value": 100.0,
     "baseline": 16.6,
     "baseline_kind": "rolling",
     "news_period": [
      "2026-11-29",
-     "2026-12-03"
-    ],
-    "error": "AuthenticationError"
-   },
-   "explanation": null,
-   "explain_state": "error"
-  },
-  {
-   "keyword": "싱크홀",
-   "spike": {
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "peak_date": "2026-11-30",
-    "peak_value": 45.7,
-    "baseline": 12.1,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-11-28",
-     "2026-12-02"
-    ],
-    "error": "AuthenticationError"
-   },
-   "explanation": null,
-   "explain_state": "error"
-  },
-  {
-   "keyword": "파업",
-   "spike": {
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "peak_date": "2026-11-30",
-    "peak_value": 21.3,
-    "baseline": 4.2,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-11-28",
-     "2026-12-02"
-    ]
-   },
-   "explanation": null,
-   "explain_state": "budget_exhausted"
-  },
-  {
-   "keyword": "손흥민",
-   "spike": {
-    "start": "2026-11-29",
-    "end": "2026-11-29",
-    "peak_date": "2026-11-29",
-    "peak_value": 57.1,
-    "baseline": 17.1,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-11-27",
-     "2026-12-01"
-    ]
-   },
-   "explanation": null,
-   "explain_state": "budget_exhausted"
-  },
-  {
-   "keyword": "블랙핑크",
-   "spike": {
-    "start": "2026-11-28",
-    "end": "2026-11-29",
-    "peak_date": "2026-11-28",
-    "peak_value": 100.0,
-    "baseline": 19.3,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-11-26",
-     "2026-12-01"
+     "2026-12-04"
     ],
     "error": "AuthenticationError"
    },
