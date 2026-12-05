@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-04 10:14 KST",
+ "generated_at": "2026-12-05 17:01 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
- "spent_usd": 0.03,
+ "spent_usd": 0.04,
  "items": [
   {
-   "keyword": "비트코인",
+   "keyword": "정전",
    "spike": {
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "peak_date": "2026-12-03",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "peak_date": "2026-12-04",
     "peak_value": 100.0,
-    "baseline": 23.8,
+    "baseline": 9.7,
     "baseline_kind": "rolling",
     "news_period": [
-     "2026-12-01",
-     "2026-12-05"
+     "2026-12-02",
+     "2026-12-06"
     ],
     "error": "AuthenticationError"
    },
@@ -24,17 +24,35 @@
    "explain_state": "error"
   },
   {
-   "keyword": "산불",
+   "keyword": "폭우",
    "spike": {
-    "start": "2026-12-01",
-    "end": "2026-12-01",
-    "peak_date": "2026-12-01",
-    "peak_value": 100.0,
-    "baseline": 1.0,
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "peak_date": "2026-12-04",
+    "peak_value": 78.3,
+    "baseline": 1.3,
     "baseline_kind": "rolling",
     "news_period": [
-     "2026-11-29",
-     "2026-12-03"
+     "2026-12-02",
+     "2026-12-06"
+    ],
+    "error": "AuthenticationError"
+   },
+   "explanation": null,
+   "explain_state": "error"
+  },
+  {
+   "keyword": "비트코인",
+   "spike": {
+    "start": "2026-12-03",
+    "end": "2026-12-04",
+    "peak_date": "2026-12-04",
+    "peak_value": 100.0,
+    "baseline": 18.1,
+    "baseline_kind": "rolling",
+    "news_period": [
+     "2026-12-01",
+     "2026-12-06"
     ],
     "error": "AuthenticationError"
    },
