@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 16:48 KST",
+ "generated_at": "2026-12-07 17:33 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
@@ -9,14 +9,14 @@
    "keyword": "비트코인",
    "spike": {
     "start": "2026-12-03",
-    "end": "2026-12-05",
+    "end": "2026-12-06",
     "peak_date": "2026-12-05",
     "peak_value": 100.0,
     "baseline": 11.5,
     "baseline_kind": "rolling",
     "news_period": [
      "2026-12-01",
-     "2026-12-07"
+     "2026-12-08"
     ],
     "error": "AuthenticationError"
    },
@@ -45,14 +45,14 @@
    "keyword": "폭우",
    "spike": {
     "start": "2026-12-04",
-    "end": "2026-12-05",
+    "end": "2026-12-06",
     "peak_date": "2026-12-04",
     "peak_value": 78.3,
     "baseline": 1.3,
     "baseline_kind": "rolling",
     "news_period": [
      "2026-12-02",
-     "2026-12-07"
+     "2026-12-08"
     ],
     "error": "AuthenticationError"
    },
