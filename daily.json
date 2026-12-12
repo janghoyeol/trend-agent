@@ -1,10 +1,28 @@
 {
- "generated_at": "2026-12-12 00:23 KST",
+ "generated_at": "2026-12-12 23:56 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
- "spent_usd": 0.02,
+ "spent_usd": 0.03,
  "items": [
+  {
+   "keyword": "아이유",
+   "spike": {
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "peak_date": "2026-12-11",
+    "peak_value": 100.0,
+    "baseline": 19.9,
+    "baseline_kind": "rolling",
+    "news_period": [
+     "2026-12-09",
+     "2026-12-13"
+    ],
+    "error": "AuthenticationError"
+   },
+   "explanation": null,
+   "explain_state": "error"
+  },
   {
    "keyword": "파업",
    "spike": {
