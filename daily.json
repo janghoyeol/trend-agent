@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13 22:36 KST",
+ "generated_at": "2026-12-14 23:29 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
- "spent_usd": 0.03,
+ "spent_usd": 0.02,
  "items": [
   {
    "keyword": "싱크홀",
@@ -35,24 +35,6 @@
     "news_period": [
      "2026-12-09",
      "2026-12-13"
-    ],
-    "error": "AuthenticationError"
-   },
-   "explanation": null,
-   "explain_state": "error"
-  },
-  {
-   "keyword": "파업",
-   "spike": {
-    "start": "2026-12-09",
-    "end": "2026-12-10",
-    "peak_date": "2026-12-09",
-    "peak_value": 100.0,
-    "baseline": 10.7,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-12-07",
-     "2026-12-12"
     ],
     "error": "AuthenticationError"
    },
