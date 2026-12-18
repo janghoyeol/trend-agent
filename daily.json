@@ -1,27 +1,8 @@
 {
- "generated_at": "2026-12-17 15:06 KST",
+ "generated_at": "2026-12-18 14:37 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
- "spent_usd": 0.01,
- "items": [
-  {
-   "keyword": "정전",
-   "spike": {
-    "start": "2026-12-14",
-    "end": "2026-12-14",
-    "peak_date": "2026-12-14",
-    "peak_value": 52.6,
-    "baseline": 12.4,
-    "baseline_kind": "rolling",
-    "news_period": [
-     "2026-12-12",
-     "2026-12-16"
-    ],
-    "error": "AuthenticationError"
-   },
-   "explanation": null,
-   "explain_state": "error"
-  }
- ]
+ "spent_usd": 0.0,
+ "items": []
 }
