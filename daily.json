@@ -1,8 +1,27 @@
 {
- "generated_at": "2026-12-22 15:51 KST",
+ "generated_at": "2026-12-23 15:15 KST",
  "watchlist_size": 38,
  "recent_days": 3,
  "model": "claude-haiku-5-5",
- "spent_usd": 0.0,
- "items": []
+ "spent_usd": 0.01,
+ "items": [
+  {
+   "keyword": "지진",
+   "spike": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "peak_date": "2026-12-22",
+    "peak_value": 58.3,
+    "baseline": 2.8,
+    "baseline_kind": "same_weekday",
+    "news_period": [
+     "2026-12-20",
+     "2026-12-24"
+    ],
+    "error": "AuthenticationError"
+   },
+   "explanation": null,
+   "explain_state": "error"
+  }
+ ]
 }
